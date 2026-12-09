@@ -3709,3 +3709,16 @@
 {"checked_at": "2026-12-09T03:16:04+00:00", "key": "amoc-index", "event": "unchanged", "schema_hash": "654cf7430fad", "value_hash": "526821529339", "byte_length": 3698, "unchanged_runs": 182}
 {"checked_at": "2026-12-09T03:16:04+00:00", "key": "bem-index", "event": "unchanged", "schema_hash": "8d4eba395a17", "value_hash": "bbd4898b0cc8", "byte_length": 1367, "unchanged_runs": 152}
 {"checked_at": "2026-12-09T03:16:04+00:00", "key": "avoimuus-terms", "event": "unchanged", "schema_hash": "ecc4bac860d1", "value_hash": "b9f8c535b40a", "byte_length": 7314, "unchanged_runs": 284}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "eurostat-fi10y", "event": "unchanged", "schema_hash": "7e1bb2e0a4a5", "value_hash": "bed4ed7748d7", "byte_length": 2793, "unchanged_runs": 13}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "ecb-dfr", "event": "changed", "schema_hash": "5199be11f09f", "value_hash": "205e4cb0d39c", "byte_length": 86421, "unchanged_runs": 0}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "vk-debt-interest", "event": "unchanged", "schema_hash": "4f7f374f1022", "value_hash": "27ab25efcbf0", "byte_length": 5828, "unchanged_runs": 4}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "vk-budget-interest", "event": "unchanged", "schema_hash": "6f9d912f5236", "value_hash": "2eef7c2ca315", "byte_length": 261066, "unchanged_runs": 61}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "fingrid-ds192", "event": "changed", "schema_hash": "f401d3757af5", "value_hash": "d854b88da672", "byte_length": 672, "unchanged_runs": 0}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "eduskunta-asia", "event": "unchanged", "schema_hash": "d67f6ffeb74e", "value_hash": "692d4e5dd7af", "byte_length": 4895, "unchanged_runs": 198}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "entsoe-day-ahead", "event": "changed", "schema_hash": "da83fabf8df4", "value_hash": "c9c294798e0b", "byte_length": 39935, "unchanged_runs": 0}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "nve-week", "event": "changed", "schema_hash": "39ab3762cc49", "value_hash": "6534ee74c488", "byte_length": 491, "unchanged_runs": 0}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "transmission-ds191", "event": "changed", "schema_hash": "9532d0ef204b", "value_hash": "b8d8af2d31bf", "byte_length": 18519, "unchanged_runs": 0}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "pxweb-klv", "event": "unchanged", "schema_hash": "5533ba4501a7", "value_hash": "029926ada953", "byte_length": 4407, "unchanged_runs": 97}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "amoc-index", "event": "unchanged", "schema_hash": "654cf7430fad", "value_hash": "526821529339", "byte_length": 3698, "unchanged_runs": 183}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "bem-index", "event": "unchanged", "schema_hash": "8d4eba395a17", "value_hash": "bbd4898b0cc8", "byte_length": 1367, "unchanged_runs": 153}
+{"checked_at": "2026-12-09T20:00:00+00:00", "key": "avoimuus-terms", "event": "unchanged", "schema_hash": "ecc4bac860d1", "value_hash": "b9f8c535b40a", "byte_length": 7314, "unchanged_runs": 285}
